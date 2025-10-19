@@ -1,0 +1,116 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F5F7FA;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+div.app-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+input[type="text"] {
+  padding: 12px 18px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  width: 60%;
+  max-width: 400px;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #4A90E2;
+  box-shadow: 0 0 10px rgba(74, 144, 226, 0.3);
+  outline: none;
+}
+
+.country-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  margin: 10px 0;
+  background-color: #EAF6FF;
+  border-radius: 12px;
+  transition: 0.2s;
+}
+
+.country-item:hover {
+  background-color: #D0EBFF;
+}
+
+button {
+  background-color: #4A90E2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #357ABD;
+}
+
+.country-card {
+  background-color: #ffffff;
+  padding: 25px;
+  margin: 20px 0;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.country-card h1 {
+  margin-top: 0;
+  color: #4A90E2;
+  font-size: 2rem;
+}
+
+.country-card p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+.country-card ul {
+  padding-left: 20px;
+}
+
+.country-card img {
+  margin-top: 15px;
+  max-width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.too-many {
+  font-weight: bold;
+  color: #FF6B6B;
+  font-size: 16px;
+  margin: 15px 0;
+}
+
+@media (max-width: 600px) {
+  div.app-container {
+    padding: 20px;
+    margin: 20px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+  }
+
+  .country-card img {
+    max-width: 100%;
+  }
+}
